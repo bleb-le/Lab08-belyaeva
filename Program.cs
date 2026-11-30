@@ -2,8 +2,8 @@
 // Console.WriteLine("Отчёт");
 // PrintLine();
 //
-// PrintHeader("Первый заголовок");
-// PrintHeader("Второй заголовок");
+// PrintHeader("первый заголовок");
+// PrintHeader("второй заголовок");
 //
 // Console.WriteLine(Max(3, 5));
 // Console.WriteLine(Max(12, 7));
@@ -34,9 +34,9 @@
 //     }
 // }
 //
-// int a6 = ReadPositive("Введите первое положительное число: ");
-// int b6 = ReadPositive("Введите второе положительное число: ");
-// Console.WriteLine($"Сумма: {Sum(a6, b6)}");
+// int a6 = ReadPositive("аведите первое число: ");
+// int b6 = ReadPositive("введите второе число: ");
+// Console.WriteLine($"сумма: {Sum(a6, b6)}");
 
 int choice;
 do
@@ -45,7 +45,7 @@ do
     Console.WriteLine("2 - большее из двух чисел");
     Console.WriteLine("3 - факториал");
     Console.WriteLine("0 - выход");
-    Console.Write("Выберите пункт: ");
+    Console.Write("выберите пункт: ");
     choice = Convert.ToInt32(Console.ReadLine());
 
     switch (choice)
@@ -67,7 +67,7 @@ do
         case 0:
             break;
         default:
-            Console.WriteLine("Нет такого пункта");
+            Console.WriteLine("нет такого пункта...");
             break;
     }
 } while (choice != 0);
